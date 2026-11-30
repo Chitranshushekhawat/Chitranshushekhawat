@@ -73,7 +73,11 @@
 ## 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ChitranshuShekhawat&theme=tokyo-night&hide_border=true" alt="Activity graph"/>
+  <img src="https://ghchart.rshah.org/36BCF7/ChitranshuShekhawat" alt="Contribution chart"/>
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ChitranshuShekhawat&theme=tokyonight" alt="Profile details"/>
 </p>
 
 ---
