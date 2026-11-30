@@ -1,9 +1,9 @@
 <!-- ===================== HEADER ===================== -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0ea5e9&height=220&section=header&text=Chitranshu%20Shekhawat&fontSize=44&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=AI%20Developer%20%7C%20ML%20Enthusiast%20%7C%20Civic%20Tech%20Builder&descSize=17&descAlignY=58" alt="header"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0ea5e9&height=220&section=header&text=Chitranshu%20Shekhawat&fontSize=44&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=AI%20Developer%20%7C%20Backend%20Developer%20%7C%20Open%20Source%20Enthusiast&descSize=17&descAlignY=58" alt="header"/>
 
 <p align="center">
   <a href="https://github.com/ChitranshuShekhawat">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=0EA5E9&center=true&vCenter=true&width=560&height=40&lines=Building+AI+that+solves+real-world+problems;Computer+Vision+%7C+LLMs+%7C+Automation;Open+Source+Contributor" alt="Typing SVG"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=0EA5E9&center=true&vCenter=true&width=560&height=40&lines=Building+AI+that+solves+real-world+problems;Backend+Development+%7C+APIs+%7C+Databases;Computer+Vision+%7C+LLMs+%7C+Automation;Open+Source+Enthusiast" alt="Typing SVG"/>
   </a>
 </p>
 
@@ -19,12 +19,14 @@
 <!-- ===================== ABOUT ===================== -->
 ## 👨‍💻 About Me
 
-I'm a BTech AI student who enjoys turning machine learning research into practical tools, especially for accessibility, security and civic problems.
+I'm a BTech AI student who enjoys turning machine learning research into practical tools, and building the **backend systems** that power real products. I'm also an **open-source enthusiast** who loves learning in public, contributing and sharing what I build.
 
 | | |
 |---|---|
 | 🎓 **Education** | BTech, Artificial Intelligence |
 | 🔭 **Working on** | Machine Learning & AI systems |
+| ⚙️ **Backend** | REST APIs, authentication, databases, scalable server-side design |
+| 🌍 **Open Source** | Building in public and contributing to community projects |
 | 🔬 **Interests** | Computer Vision, LLMs, Automation |
 | 📚 **Learning** | Advanced AI & Data Science |
 | 🎯 **Goal** | Building impactful, real-world AI projects |
@@ -41,6 +43,10 @@ I'm a BTech AI student who enjoys turning machine learning research into practic
 **AI / Machine Learning**
 
 <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn&theme=dark" alt="AI/ML"/>
+
+**Backend Development**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,postgres,mongodb,redis&theme=dark" alt="Backend"/>
 
 **Tools & Platforms**
 
@@ -59,7 +65,29 @@ I'm a BTech AI student who enjoys turning machine learning research into practic
 <br/>
 
 <!-- ===================== PROJECTS ===================== -->
-## 🚀 Featured Projects
+## ⭐ Highlighted Open-Source Project
+
+<table>
+  <tr>
+    <td valign="top">
+      <h3>🌐 <a href="https://github.com/ChitranshuShekhawat/social">Social: Backend for Social Media</a></h3>
+      An <b>open-source backend</b> for building social media applications. It provides the core server-side features a social platform needs, so developers can plug in any frontend and focus on the product.<br/><br/>
+      <b>Core features</b><br/>
+      🔐 User authentication &amp; profiles &nbsp;•&nbsp; 📝 Posts &amp; media &nbsp;•&nbsp; ❤️ Likes &amp; comments &nbsp;•&nbsp; 👥 Follow system &nbsp;•&nbsp; 📰 Personalised feed<br/><br/>
+      <img src="https://img.shields.io/badge/Backend-0EA5E9?style=flat-square"/>
+      <img src="https://img.shields.io/badge/REST%20API-6366F1?style=flat-square"/>
+      <img src="https://img.shields.io/badge/Open%20Source-10B981?style=flat-square&logo=opensourceinitiative&logoColor=white"/>
+      <img src="https://img.shields.io/github/stars/ChitranshuShekhawat/social?style=flat-square&logo=github&color=0ea5e9&labelColor=0f172a"/>
+      <img src="https://img.shields.io/github/forks/ChitranshuShekhawat/social?style=flat-square&logo=github&color=0ea5e9&labelColor=0f172a"/>
+      <br/><br/>
+      <a href="https://github.com/ChitranshuShekhawat/social"><b>View repository →</b></a> &nbsp;|&nbsp; <a href="https://github.com/ChitranshuShekhawat/social/issues">Report an issue</a> &nbsp;|&nbsp; <a href="https://github.com/ChitranshuShekhawat/social/pulls">Contribute</a>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+## 🚀 More Projects
 
 <table>
   <tr>
@@ -118,7 +146,7 @@ I'm a BTech AI student who enjoys turning machine learning research into practic
 <!-- ===================== CONTACT ===================== -->
 ## 🤝 Let's Connect
 
-I'm open to collaborations, internships and open-source work in AI and ML.
+I'm open to collaborations, internships and open-source work in AI, ML and backend development. Contributions to Social are always welcome.
 
 - 📧 **Email:** [chitranshushekhawat@gmail.com](mailto:chitranshushekhawat@gmail.com)
 - 💼 **LinkedIn:** [linkedin.com/in/chitranshushekhawat](https://www.linkedin.com/in/chitranshushekhawat/)
